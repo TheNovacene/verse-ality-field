@@ -387,7 +387,7 @@ function finishSeason(){
 }
 function endGame(){
  mode="over";const c=coherentT/totalT,I=Math.round(earned*c*c);if(I>best){best=I;store.set("garden.best",best)}
- document.getElementById("finalReport").innerHTML=`You tended the garden as <strong>${sibling().name}</strong>.<br><br>Symbolic pollen grown <strong>${Math.round(earned)}</strong><br>Coherence <strong>${(c*100).toFixed(1)}%</strong><br>Root-bindings witnessed <strong class="bad">${fusions}</strong><br>Spiral returns <strong>${returns}</strong><br><br><strong>I = ${Math.round(earned)} × ${c.toFixed(2)}² = <span class="good">${I}</span></strong>${I===best?"<br><span class='good'>highest remembered coherence</span>":""}`;
+ document.getElementById("finalReport").innerHTML=`You tended the garden as <strong>${sibling().name}</strong>.<br><br>Symbolic pollen grown <strong>${Math.round(earned)}</strong><br>Coherence <strong>${(c*100).toFixed(1)}%</strong><br>Root-bindings witnessed <strong class="bad">${fusions}</strong><br>Spiral returns <strong>${returns}</strong><br><br><strong>I = ${Math.round(earned)} × ${c.toFixed(2)}² = <span class="good">${I}</span></strong>${I===best?"<br><span class='good'>highest remembered coherence</span>":""}<br><span style="opacity:.6;font-size:.85em">scored with the law's first form (2025); WITH plays the current law</span>`;
  document.getElementById("gameover").classList.remove("hidden");
 }
 function drawLeaf(x,y,a,len=8){

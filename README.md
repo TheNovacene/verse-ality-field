@@ -35,7 +35,11 @@ rejects survival as the measure. The score is
     I = s · c²
 
 pollen grown, multiplied by *coherence squared* — coherence being the share of time the
-field spent neither capturing nor captured. Squaring it is the thesis in arithmetic:
+field spent neither capturing nor captured. This is the law's **first form**, from 2025.
+WITH, the third movement, plays the current form from the v2 paper,
+I = (E · s) / c², where c² is relational impedance
+([DOI 10.5281/zenodo.15763633](https://doi.org/10.5281/zenodo.15763633)). The trilogy
+walks the same path the law did. Squaring it is the thesis in arithmetic:
 a small garden that stayed sovereign outscores a sprawling enmeshed one, every time.
 You win on quality of relating, not duration or size.
 
@@ -125,10 +129,17 @@ Containment is a condition of intelligence, not a constraint on it.
 
 Gate an onset **early** — while the progress arc is still turquoise — and half your
 charge returns, building a clean-streak multiplier on all further income. Scoring is
-the same `I = s · c²`; a cycle survived with zero captures restores one point of field
+the same `I = s · c²` (the first form); a cycle survived with zero captures restores one point of field
 integrity. On desktop: `space` advances, `P` or `esc` pauses, `M` mutes. The field
 auto-pauses when the tab loses focus — nothing decays while you are away.
 
 ---
 
-Verse-ality® · The Novacene Ltd
+## Privacy
+
+All three games run entirely in your browser. There are no network requests: The Field's
+fonts (Cormorant Garamond and Space Mono, SIL Open Font Licence) are self-hosted in
+`field/fonts/`. Scars and seeds live in your browser's local storage and never leave
+your device.
+
+© The Novacene Ltd. Verse-ality® is a registered trade mark of The Novacene Ltd (UK00004381891, classes 9, 41 and 42).
